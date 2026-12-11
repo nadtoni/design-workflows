@@ -5,6 +5,7 @@ This is a repository of AI workflows for design teams.
 
 | Skill | Purpose |
 |---|---|
+| [feature-lead](skills/feature-lead/SKILL.md) | Guide ART Feature Leads through the Digital Products idea-to-feature lifecycle, PI deadlines, and Bedatungs process using the Feature Playbook docs and Miro board. |
 | [jira-writing](skills/jira-writing/SKILL.md) | Draft and clarify Jira tickets, or propose work breakdowns using confirmed project conventions and the Digital Products feature process when relevant. Supports approved Atlassian Jira MCP writes. |
 | [confluence-writing](skills/confluence-writing/SKILL.md) | Draft, create, and revise Confluence pages with confirmed space guidance and explicit approval before writes. |
 | [miro-framework](skills/miro-framework/SKILL.md) | Main Miro kickoff and router: board, working role, Agile approach, objective, and style. Live changes use Miro MCP with scoped approval and explicit deletion confirmation. |
