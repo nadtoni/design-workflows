@@ -141,8 +141,9 @@ open questions, and agreed follow-up owners if known. Do not invent ownership,
 votes, consensus, estimates, or test results. A created board is not a completed
 workshop or a delivered software Increment.
 
-For Jira handoff, use [jira-writing](../jira-writing/SKILL.md) with its project,
-`(PAI)`, `Pikachu`, and approval rules. A Miro request does not authorize Jira writes.
+For Jira handoff, use [jira-writing](../jira-writing/SKILL.md) with its
+confirmed project conventions and approval rules. A Miro request does not
+authorize Jira writes.
 Do not automatically add Jira title markers to Miro notes.
 
 ## Quality gate

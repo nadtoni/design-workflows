@@ -108,7 +108,7 @@ Do not use a row per department as the default delivery slice.
 An actor/scenario map, candidate slices, traceable coverage, and unresolved
 decisions. For ticket drafting, hand off to
 [jira-writing](../../jira-writing/SKILL.md); board approval is not Jira-write
-approval, and that skill's allowed projects, `(PAI)`, and `Pikachu` rules apply.
+approval, and that skill's confirmed project conventions and approval rules apply.
 
 ## Prioritization and refinement
 
