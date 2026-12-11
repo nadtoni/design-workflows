@@ -13,6 +13,8 @@ Evaluate a Porsche digital interface design against the defined design rules and
 
 > **Read-only by default:** This skill identifies findings; it never changes Figma. When a user explicitly approves one concrete finding for implementation, hand off to `porsche-ux-figma-edit`.
 
+> **Mobile or web first:** Before reviewing, decide whether the design is a mobile app screen or a web screen. For mobile app screens (Porsche App Design System, Figma-only), apply the `porsche-mobile-ds` hard rules instead of the web PDS component and token checks (notably Rule 10); the brand and layout rules still apply. If unclear, ask.
+
 ## Goal
 
 Identify violations, weaknesses, and strengths in a design relative to the Porsche design language, PDS guidelines, and established layout rules. Deliver clear, actionable feedback.
