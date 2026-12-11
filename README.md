@@ -1,11 +1,12 @@
-# workflows-pikachu
-This is a repository of AI workflows for the Pikachu Team.
+# design-workflows
+This is a repository of AI workflows for design teams.
 
 ## Skills
 
 | Skill | Purpose |
 |---|---|
-| [jira-writing](skills/jira-writing/SKILL.md) | Draft and clarify Pikachu stories, or propose work breakdowns, using observed team conventions. Supports paste-ready text and explicitly approved Jira-Skyway MCP writes. |
+| [jira-writing](skills/jira-writing/SKILL.md) | Draft and clarify Jira tickets, or propose work breakdowns using confirmed project conventions and the Digital Products feature process when relevant. Supports approved Atlassian Jira MCP writes. |
+| [confluence-writing](skills/confluence-writing/SKILL.md) | Draft, create, and revise Confluence pages with confirmed space guidance and explicit approval before writes. |
 | [miro-framework](skills/miro-framework/SKILL.md) | Main Miro kickoff and router: board, working role, Agile approach, objective, and style. Live changes use Miro MCP with scoped approval and explicit deletion confirmation. |
 | [Miro: Scrum Master](skills/miro-framework/miro-scrum-master/SKILL.md) | Retrospectives, Sprint collaboration, flow, and working agreements. |
 | [Miro: Product Owner](skills/miro-framework/miro-product-owner/SKILL.md) | Discovery, story mapping, prioritization, and outcome roadmaps. |
@@ -25,16 +26,19 @@ Without a connected Miro MCP and board URL, the output is an offline plan, not
 a board edit. Deletion requires confirmation of exact items and cannot be undone
 through the tool. No Jira writes are implied by Miro changes.
 
-`jira-writing` is a standalone Pikachu skill, not part of the Porsche UX bundle.
-It operates only on `PIKACHU`/`C3PO` tickets, with the Pikachu board as its board
-context. Every AI-created or rewritten ticket requires a leading `(PAI)` title
-marker and the exact `Pikachu` label, including tickets in C3PO. New titles use
-known bracketed workstreams, such as `(PAI) [Design] ...`; rewrites preserve
-existing notation. Existing labels are retained, and other observed tag additions
-require approval. Example board links are not fixed filters; the current MCP
-cannot verify board membership.
+`jira-writing` and `confluence-writing` are separate skills, not part of the
+Porsche UX bundle. Jira has no default project, board, title marker, or label:
+confirm the target project and applicable conventions per request, and keep
+reads and writes within that scope. For relevant feature work, use the Digital
+Products lifecycle in [From Idea to Feature](https://porschedigital.atlassian.net/wiki/spaces/DPA/pages/7122291150/From+Idea+to+Feature)
+and the [Feature Playbook](https://porschedigital.atlassian.net/wiki/spaces/DPA/pages/7122291319/Feature+Playbook).
+Drafting works without MCP. Jira and Confluence reads/writes use the connected
+Atlassian MCP; publishing requires approval of the exact content and target.
+The [Bedatungs feature process](https://porschedigital.atlassian.net/wiki/spaces/DPA/pages/7122318977/Process+Bedatungs+-Feature)
+applies only when that process is explicitly relevant. Use the
+[DP Alignments & Processes](https://porschedigital.atlassian.net/wiki/spaces/DPA/pages/7122295807/DP+Alignments+Processes)
+reference for current PI alignment; verify cycle dates rather than reusing
+historical dates.
 
-Ticket drafting works without MCP. Reading or publishing tickets requires an
-authenticated Jira-Skyway connection; publishing always requires approval of the
-exact content and target. Bug, epic, and subtask templates are not yet established
-from the sampled stories and require relevant examples or explicit instructions.
+The Porsche UX collection remains a separate, intentionally Porsche-specific
+bundle.
