@@ -30,6 +30,7 @@ A phase can have one or more skills. Some skills are useful across multiple phas
 | `porsche-ux-prototype` | Phase 3 — Prototype & Test | ✅ Available |
 | `porsche-ux-design-review` | Phase 3–4 — review a design against PDS & brand rules | ✅ Available |
 | `porsche-ux-figma-edit` | Phase 3–4 — apply one explicitly approved Figma change | ✅ Available |
+| `porsche-mobile-ds` | Phase 3–4 — design/review mobile app screens with the Figma-only App Design System | ✅ Available |
 | `porsche-pds-html-presentation` | Cross-phase — any output as visual HTML | ✅ Available |
 | `porsche-ux-github` | Cross-phase — bug reports & feature requests | ✅ Available |
 | `porsche-ux-measurement` | Phase 5 — Measure (behavioural + attitudinal KPI tracking) | ✅ Available |
@@ -302,6 +303,7 @@ pux reinstall skills / update skills     → run: npx github:porsche-code/porsch
 Figma URL + "React prototype"            → porsche-ux-prototype
 "apply this review finding in Figma" / "Figma Änderung umsetzen" → porsche-ux-figma-edit
 "Measurement Framework" / "UX KPIs" / "Funnel Analyse" / "Journey Analyse" → porsche-ux-measurement
+"mobile design system" / "app screen" / "Porsche App Design System" → porsche-mobile-ds
 "HTML presentation" / "Slide deck"       → porsche-pds-html-presentation
 "review this design" / "Designreview" / "bewerte diesen Screen" → porsche-ux-design-review
 "Which skill should I use?"              → porsche-ux-workflow (this skill)
