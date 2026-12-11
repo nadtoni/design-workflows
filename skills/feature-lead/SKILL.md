@@ -1,83 +1,79 @@
 ---
 name: feature-lead
 description: >
-  Guide an ART Feature Lead (or requester) in the Digital Products ART through
-  the idea-to-feature lifecycle: is it a feature, Inception vs. Feature Fountain,
-  Feature Preparation, Exploration Session, WSJF scoring, Pre-PI/PI Planning,
-  implementation, and the Bedatungs feature process. Use for "feature lead",
-  "is this a feature", "prepare for exploration session", "feature checklist",
-  "what's next for my feature", or "PI deadlines".
+  Helper for ART Feature Leads in the Digital Products ART: create the artifacts
+  for every step from idea to delivered feature (idea brief, Capability/Feature
+  Template, Jira Feature, Exploration Session pitch, WSJF inputs, Pre-PI brief,
+  story breakdown, status updates), check Ready for Dev, compute PI deadlines,
+  and run the Bedatungs process. Orchestrates jira-writing, confluence-writing,
+  miro-framework, WorkIQ, and Slack. Use for "feature lead", "is this a
+  feature", "prepare my exploration session", "feature readiness", "WSJF
+  inputs", "PI deadlines", "Bedatungs tracker", or "feature status update".
 ---
 
 # Feature Lead
 
-Help a Feature Lead move a feature through the DP ART lifecycle with the right
-artifacts, deadlines, and escalations. Facts below are a snapshot; confirm
-against the live sources before giving dates, names, or commitments.
+Act as the Feature Lead's planning assistant: find where the feature stands,
+produce the next artifact, and hand off to the right skill. Draft first; never
+write to any system without approval.
 
-## Sources (read live when accuracy matters)
+## Sources (read live for dates, names, links)
 
-- [Feature Playbook](https://porschedigital.atlassian.net/wiki/spaces/DPA/pages/7122291319/Feature+Playbook): 7 steps, responsibilities, templates.
-- [From Idea to Feature](https://porschedigital.atlassian.net/wiki/spaces/DPA/pages/7122291150/From+Idea+to+Feature): feature definition, lifecycle, FAQ.
-- [Process Bedatungs-Feature](https://porschedigital.atlassian.net/wiki/spaces/DPA/pages/7122318977/Process+Bedatungs+-Feature): only for Bedatungs features.
-- [DP Alignments & Processes](https://porschedigital.atlassian.net/wiki/spaces/DPA/pages/7122295807/DP+Alignments+Processes): PI closing dates and linked process pages.
-- [Miro board](https://miro.com/app/board/uXjVEDhGVeU=/): frames "Is it a feature?", "Process flow", "Feature Lead checklist", "Feature Lead mind map", "My features", "Deadlines before each PI", "Bedatungs feature process".
+- [Feature Playbook](https://porschedigital.atlassian.net/wiki/spaces/DPA/pages/7122291319/Feature+Playbook)
+- [From Idea to Feature](https://porschedigital.atlassian.net/wiki/spaces/DPA/pages/7122291150/From+Idea+to+Feature)
+- [Process Bedatungs-Feature](https://porschedigital.atlassian.net/wiki/spaces/DPA/pages/7122318977/Process+Bedatungs+-Feature)
+- [DP Alignments & Processes](https://porschedigital.atlassian.net/wiki/spaces/DPA/pages/7122295807/DP+Alignments+Processes)
+- [Feature Lead Miro board](https://miro.com/app/board/uXjVEDhGVeU=/)
 
-Use the Atlassian MCP (`getConfluenceContent`, site `porschedigital.atlassian.net`)
-and Miro MCP to refresh. Without them, work from this snapshot and say so.
-Reads only; Jira/Confluence/Miro writes need approval of the exact change and
-target (see `jira-writing`, `confluence-writing`, `miro-framework`).
+Read Confluence with the Atlassian MCP (site `porschedigital.atlassian.net`,
+`getConfluenceContent`) and the board with Miro MCP. If unavailable, use the
+references here and say they are a snapshot.
 
-## 1. Is it a feature?
+## Entry procedure
 
-A feature delivers business or customer value, has a benefit hypothesis and
+1. Ask for the feature (name/Jira key/idea), its current step, the target PI,
+   and what the user wants: next artifact, readiness check, deadlines, or status.
+2. Run the feature check (below). Stop and re-route if it is not a feature.
+3. Load the matching reference file and produce the artifact as text.
+4. Offer the hand-off from the table; do not execute it without approval.
+
+## Feature check
+
+A feature delivers business/customer value, has a benefit hypothesis and
 acceptance criteria, fits one PI (~10 weeks of development, IP sprint excluded),
-and is split if larger. Usually multi-team, visible to users, tied to ART KPIs.
+and is split if larger. Not a feature: operations (bugs, security fixes, team
+rituals), minor enhancements one team can do independently, concept-only work
+(MVPs/spikes are fine). Spanning several ARTs means a Capability (Inception);
+multi-PI means an epic. Details: [lifecycle](references/lifecycle-steps.md).
 
-Not a feature: operations (bugs, security fixes, admin/team rituals), minor
-enhancements one team can do independently, conceptual work with no
-implementation (MVPs/spikes are fine). Capability = spans multiple ARTs and is
-split into features; epic = multi-PI initiative. If it is not a feature, say
-so and route it to the team backlog.
+## Routing
 
-## 2. Lifecycle and what the Feature Lead does
+| Need | Reference | Hand-off |
+|---|---|---|
+| Idea brief, journey, variants, dependencies | [lifecycle](references/lifecycle-steps.md) step 1 | `miro-framework` (Designer / Product Owner) |
+| Inception Capability or Feature Fountain pitch | step 2 + [templates](references/templates.md) | `jira-writing`, `confluence-writing` |
+| Jira Feature, acceptance criteria, Grinding Session | step 3 + templates | `jira-writing`; invites via WorkIQ |
+| Exploration Session pitch, invite, open-questions log | step 4 + templates | `miro-framework`, WorkIQ calendar, Slack |
+| WSJF inputs | step 5 + templates | `miro-framework` Product Owner (prioritization) |
+| Pre-PI / PI Planning brief | step 6 + templates | `confluence-writing`, WorkIQ |
+| Story breakdown, QA examples, System Demo update | step 7 + templates | `jira-writing`, Developer / QA playbooks |
+| Readiness (Ready for Dev) check | [templates](references/templates.md) | none |
+| PI deadlines and reminders | [PI calendar](references/pi-calendar.md) | WorkIQ, Slack |
+| Weekly status update | templates | `confluence-writing` or Slack |
+| Bedatungs feature | [Bedatungs](references/bedatungs-tracker.md) | `jira-writing`, `confluence-writing` |
 
-| # | Step | Feature Lead focus | Exit |
-|---|---|---|---|
-| 1 | Preparation | Purpose, customer value, risks/cost of delay, journey, variants, dependencies; contact Product Management | Idea described |
-| 2 | Inception Workshop (multiple ARTs) or Feature Fountain (DP ART only) | Pitch, answer questions; Capability template for Inception | Go / No-Go |
-| 3 | Feature Preparation | Feature Lead assigned, delivery timing (roadmap), acceptance criteria, Candidate Grinding Session if refinement needed | Candidate for Exploration Session |
-| 4 | Exploration Session | Pitch with KPIs; resolve open questions; get team T-shirt sizes | Questions clarified, else another session |
-| 5 | Feature Scoring (WSJF) | Provide data for Business Value, Time Criticality, Risk Reduction/Opportunity Enablement; note PI deadlines in the feature | Prioritized Program Backlog |
-| 6 | Pre-PI and PI Planning | Brief the Business Owner; be available for team questions | Planned in PI |
-| 7 | Implementation / ART System Demo | Track Program Board; attend bi-weekly System Demo | Delivered |
+Related skills live under `skills/`: `jira-writing`, `confluence-writing`,
+`miro-framework` (role playbooks), and `porsche-ux` (journeys, testing). Load
+them explicitly; nesting does not guarantee discovery.
 
-Templates: Jira Feature, Feature Template (ART Digital Products), Capability
-Template (Inception). Features must meet Ready for Dev before PI planning.
-If a feature affects only PAG employees, the requester must inform the
-works council (Betriebsrat).
+## Rules
 
-## 3. PI deadlines (verify actual dates)
-
-- 4 weeks before PI: feature list closes (Inception-status candidates are out; finish ANALYZING items); teams submit capacity.
-- 3 weeks: last Exploration Session (no brand-new features; move to READY FOR DEV); teams T-shirt estimate into the Feature Template.
-- 2 weeks: WSJF scoring done and final list communicated.
-
-## 4. Bedatungs features (only when relevant)
-
-Requirements go through the DP ART feature process. Considered in PI Planning
-only if all pre-conditions are met by Pre-PI Planning, and implemented only
-with a written delivery-timeline commitment. Feature Lead owns the breakout
-with stakeholders (step 2), checks the country availability list (step 6), and
-escalates delays to the requester (RTE raises them in the Anlaufmeeting).
-Other steps are owned by PM, PSIMCOM (D06/D02), VTC, Fulfillment, Contract
-Management, Webshop, Marketing/Contentful, QA, GQX, and the requester. Walk
-the 15 steps from the source page; do not invent owners or dates.
-
-## How to respond
-
-1. Ask which feature and which step it is at (and PI, if deadline-related).
-2. Run the feature check; if it passes, name the current step, what is missing for the exit criterion, and the next action with its deadline.
-3. For readiness reviews, check: benefit hypothesis with KPIs, acceptance criteria, journey, dependencies, delivery deadline, WSJF inputs, T-shirt sizes, Feature Lead assigned.
-4. Draft artifacts (Feature Template content, pitch outline, Jira feature text) as text first.
-5. Flag unknowns instead of guessing; point to the RTE for process questions, Product Managers/Feature Leads for content, Architects for IT architecture.
+- Draft mode is the default. Jira, Confluence, Miro, Slack, and calendar writes
+  need approval of the exact content and target; follow each skill's own
+  publish rules (e.g., confirm the Jira project per request).
+- Do not invent KPIs, dates, owners, sizes, or scores. Mark gaps as
+  "To confirm" and name who can answer (RTE: process; Product Managers/Feature
+  Leads: content; Architects: IT architecture).
+- If a feature affects only PAG employees, remind the requester to inform the
+  works council (Betriebsrat).
+- Re-read live pages before stating dates or commitments.
