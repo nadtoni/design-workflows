@@ -25,6 +25,10 @@ write to any system without approval.
 - [DP Alignments & Processes](https://porschedigital.atlassian.net/wiki/spaces/DPA/pages/7122295807/DP+Alignments+Processes)
 - [Feature Lead Miro board](https://miro.com/app/board/uXjVEDhGVeU=/)
 
+The [DP Feature Template](https://porschedigital.atlassian.net/wiki/spaces/DPA/pages/7122293658/DP+Feature+Template+Draft)
+is the authoritative feature format. Other pages, templates, and boards:
+[locations](references/locations.md).
+
 Read Confluence with the Atlassian MCP (site `porschedigital.atlassian.net`,
 `getConfluenceContent`) and the board with Miro MCP. If unavailable, use the
 references here and say they are a snapshot.
